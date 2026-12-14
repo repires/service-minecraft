@@ -172,7 +172,7 @@ The repository includes automated GitHub Actions workflows that run on every com
 The workflow status is displayed via a badge at the top of README.md. Both checks must pass before merging changes.
 
 **Configuration Files:**
-- `.markdownlint.json`: Markdown linting rules (allows line length up to 120 chars, permits HTML img tags)
+- `.markdownlint.json`: Markdown linting rules (permits HTML img tags; MD013 line-length is disabled because this README uses one-line-per-paragraph style and contains unbreakable link destinations over 120 chars)
 - `.cspell.json`: Custom dictionary for technical terms (anax, containerized, Spigot, etc.)
 
 ## Troubleshooting

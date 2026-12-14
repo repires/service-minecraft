@@ -5,6 +5,7 @@
     "anax",
     "amd64",
     "arm64",
+    "configstate",
     "containerized",
     "distclean",
     "helloworld",

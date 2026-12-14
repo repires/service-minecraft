@@ -4,10 +4,14 @@ on:
   push:
     paths:
       - 'README.md'
+      - '.cspell.json'
+      - '.markdownlint.json'
       - '.github/workflows/documentation-quality.yml'
   pull_request:
     paths:
       - 'README.md'
+      - '.cspell.json'
+      - '.markdownlint.json'
       - '.github/workflows/documentation-quality.yml'
 
 jobs:

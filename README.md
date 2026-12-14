@@ -1,4 +1,5 @@
 # service-minecraft
+
 ![Architecture](https://img.shields.io/badge/architecture-arm64%2C%20x86%20-green)
 ![License](https://img.shields.io/github/license/open-horizon-services/service-minecraft)
 ![Contributors](https://img.shields.io/github/contributors/open-horizon-services/service-minecraft)
